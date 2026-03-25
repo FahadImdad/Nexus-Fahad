@@ -5,36 +5,52 @@ smart_default: false
 
 > **Purpose**: Define what you want to achieve (for AI context)
 >
-> **Updated**: 2026-01-23
+> **Updated**: 2026-02-08
 
 ---
 
 ## Current Role
 
-AI & Data Science Intern at Systems Limited (June 2025 - Present)
+**AI Agent Engineer at Beam AI** (November 2025 - Present)
+- Designing and deploying autonomous AI agents for enterprise clients
+- Building multi-step agent architectures with LLM orchestration
+- Clients: Booth & Partner, UNiDAYS, Sunday Natural
+
+## Previous Role
+
+**AI & Data Science Intern at Systems Limited** (June 2025 - October 2025)
+- Developed AI solutions in Computer Vision, NLP, and Generative AI
+- Led Medical Claim App, AI Shopping Platform projects
+
+**Education:**
 BS Computer Science Graduate - Salim Habib University (Gold Medallist, CGPA 3.68/4.0)
+Graduated: Fall Semester 2024 | Degree Issued: 21 May 2025
 
 ---
 
-## Short-Term Goal (3 months)
+## Short-Term Goal (3-6 months)
 
-**Apply for MSc Robotics at University of Bristol + Think Big Scholarship**
+**Move Abroad - Study or Work**
 
-**Why This Matters**:
-Pursue advanced robotics education at one of UK's top facilities (Bristol Robotics Laboratory)
+Secure an opportunity to relocate internationally through either:
 
-**Success Metrics**:
-- [ ] Complete Bristol MSc Robotics application (deadline: 27 Aug 2026)
-- [ ] Submit Think Big scholarship application (deadline: 10 Apr 2026, 10am UK)
-- [ ] Confirm English language exemption or take IELTS (Profile E: 6.5 overall, 6.0 each)
-- [ ] Upload transcript and degree certificate
+**Option A - Graduate Study:**
+- MSc programs in AI, Robotics, Computer Science, or Machine Learning
+- Target countries: UK, US, Canada, Europe
+- Programs of interest: MSc Robotics (Bristol), AI/ML programs at top universities
+- Timeline: Applications for Fall 2026/2027 intake
 
-**Think Big Scholarship Essays (1000 chars each)**:
-- Q1: Achievements & Ambition (Gold Medal, NASA awards, AI projects)
-- Q2: Community/Networks (IEEE Chairperson, WIE initiative, flood relief)
-- Q3: Why Bristol + Career Goals (Robotics + AI trajectory)
+**Option B - International Work:**
+- Remote AI/ML Engineer roles with international companies
+- On-site positions with visa sponsorship (AI Agent Engineer, ML Engineer, Computer Vision Engineer)
+- Target countries: US, Canada, UK, EU, Middle East
+- Focus: Agentic AI, LLM engineering, Computer Vision, Robotics
 
-**Scholarship Value**: Up to £26,000 + £3,000 living bursary
+**Strategy:**
+- Exploring both paths simultaneously
+- Will decide based on best opportunity (funding, career growth, research potential)
+- Leveraging: Gold Medal credentials, Beam AI experience, enterprise portfolio
+
 
 ---
 
@@ -42,12 +58,29 @@ Pursue advanced robotics education at one of UK's top facilities (Bristol Roboti
 
 Advance in AI/Robotics field combining ML, Computer Vision, and autonomous systems expertise
 
+Build a career at the intersection of:
+- Language (NLP, LLMs)
+- Vision (Computer Vision, Multimodal AI)
+- Autonomous Action (Robotics, Embodied AI)
+
 ---
 
 ## Work Style & Preferences
 
 **Focus Areas**: AI, Machine Learning, Robotics, Computer Vision, NLP, Agentic AI
 
+**Current Specialization:**
+- Agentic AI Design & LLM Orchestration
+- Multi-step agent architectures
+- Graph-based workflow systems
+- Enterprise automation solutions
+
 ---
 
-**Last Updated**: 2026-01-23
+**Last Updated**: 2026-02-08
+
+---
+
+## Additional Context
+
+For complete detailed profile including all projects, skills, certifications, and official documents, see: `complete-profile.md`

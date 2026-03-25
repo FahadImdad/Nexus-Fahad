@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>cv-vibot-erasmus.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="muhammad-fahad-imdad">Muhammad Fahad Imdad</h1>
+<p>fahadimdad966@gmail.com | +92 314 7800991 | <a href="https://linkedin.com/in/muhammadfahadimdad">linkedin.com/in/muhammadfahadimdad</a> | <a href="https://github.com/FahadImdad">github.com/FahadImdad</a> | <a href="https://fahadimdad.com">fahadimdad.com</a></p>
+<hr>
+<h2 id="education">Education</h2>
+<p><strong><a href="https://www.fahadimdad.com/education/academic-background">BS Computer Science</a></strong> — Salim Habib University, Karachi, Pakistan
+March 2021 – May 2025</p>
+<p>CGPA 3.68/4.0 | Gold Medallist — highest academic performance in programme
+Dean's Honour Award — 7 consecutive semesters (Spring 2021 through Fall 2024)
+English medium of instruction throughout</p>
+<p>Relevant coursework: Computer Vision, Machine Learning, Deep Learning, Natural Language Processing, Artificial Intelligence, Software Engineering, Data Structures &amp; Algorithms, Database Systems, Operating Systems, Computer Networks</p>
+<p><strong>GCE AS &amp; A Levels</strong> — Private, Karachi, Pakistan
+July 2019 – November 2020</p>
+<hr>
+<h2 id="research-interests">Research Interests</h2>
+<p>Vision and robotics are not separate interests for me — they are two halves of the same problem. My core research direction is at their intersection: how a system perceives a scene, extracts actionable structure from it, and translates that into reliable physical behaviour. Specifically I am interested in:</p>
+<p>Vision-based robot perception and spatial understanding for real-world deployment
+Real-time object detection, tracking, and segmentation under computational constraints
+Language-conditioned robot control and vision-language grounding
+Autonomous systems that operate robustly in unstructured environments</p>
+<hr>
+<h2 id="professional-experience">Professional Experience</h2>
+<p><strong><a href="https://www.fahadimdad.com/experience/work-experience">AI Agent Engineer</a></strong> — <a href="https://beam.ai">Beam AI</a>
+November 2025 – Present | Karachi, Pakistan</p>
+<p>I design and deploy autonomous AI systems for enterprise clients including UNiDAYS and Sunday Natural. The core of the work is building systems that reason and act across long multi-step workflows — graph-based LLM orchestration, hierarchical planning that decomposes goals into executable steps, dynamic task routing with error recovery, and context management for production-scale pipelines. What this has taught me beyond the ML side is how intelligent systems have to be engineered, not just trained, to be reliable.</p>
+<p><strong><a href="https://www.fahadimdad.com/experience/work-experience">AI &amp; Data Science Intern</a></strong> — <a href="https://systemsltd.com">Systems Limited</a>
+June 2025 – October 2025 | Karachi, Pakistan</p>
+<p>Systems Limited is one of Pakistan's largest IT companies, operating across 20+ countries. I worked across three projects. Led development of a Medical Claim App (Azure OCR + Azure OpenAI) that extracts and validates handwritten prescriptions against health policy. Built an AI-powered conversational shopping platform using React, FastAPI and Azure OpenAI with multi-agent LLM and vector-based RAG. Trained a ResNet50-based defect detection model on the MVTec AD benchmark for manufacturing quality assurance.</p>
+<p><strong><a href="https://www.fahadimdad.com/experience/work-experience">Research Intern</a></strong> — <a href="https://smartcitylab.neduet.edu.pk">Smart City Lab, NCAI-NEDUET</a>
+March 2023 – August 2023 | Karachi, Pakistan</p>
+<p>NCAI-NEDUET is a national AI research centre under Pakistan's Higher Education Commission. I built an AR Circuit Simulator using Unity and ARCore where the core component is a computer vision model that detects physical electronic components in real time and overlays interactive virtual connections. The app included circuit simulation, waveform visualisation, and component customisation. This was my first experience designing a CV system that feeds directly into a physical interaction loop.</p>
+<hr>
+<h2 id="computer-vision-projects">Computer Vision Projects</h2>
+<p><strong><a href="https://www.fahadimdad.com/projects/ai-robotics/robotics-embodied-ai-systems">Robotic Arm via Computer Vision</a></strong>
+Hand-tracking robotic arm using MediaPipe and OpenCV. Gesture-based control — hand position maps in real time to servo commands with live visualisation. This is the project I think about most when I consider what vision-to-action really means at the mechanical level.</p>
+<p><strong><a href="https://www.fahadimdad.com/projects/ai-robotics/computer-vision-real-time-ai">Visual Defect Detection</a></strong>
+ResNet50-based classifier trained on the MVTec AD dataset for industrial anomaly detection. Built a Streamlit UI for manufacturing inspection. Deployed in production at Systems Limited.</p>
+<p><strong><a href="https://www.fahadimdad.com/projects/ai-robotics/computer-vision-real-time-ai">Vehicle Counting &amp; Speed Detection</a></strong>
+Lane-wise vehicle counting with YOLOv8 and speed estimation with YOLOv11 — real-time multi-vehicle tracking for traffic monitoring.</p>
+<p><strong><a href="https://fahadimdad.com/projects/computer-vision">Fire Detection</a></strong>
+YOLOv8 model trained on real video footage for fire and incident detection. Built for safety-critical monitoring requiring low-latency inference.</p>
+<p><strong><a href="https://www.fahadimdad.com/projects/immersive-tech-arvrxr">AR Circuit Simulator</a></strong> — NCAI-NEDUET Smart City Lab
+AR application using Unity and ARCore. The AI model detects physical hardware components and overlays interactive virtual circuit connections in real time. Used as an educational tool for STEM learning.</p>
+<p><strong><a href="https://www.fahadimdad.com/projects/ai-robotics/multimodal-generative-ai-systems">AI Medical Interview Platform</a></strong>
+Interview simulator for radiology professionals using Google Gemini. Includes voice-based Q&amp;A with real-time transcription, rubric-based AI feedback, and a computer vision proctoring system for exam integrity monitoring.</p>
+<hr>
+<h2 id="robotics--intelligent-systems-projects">Robotics &amp; Intelligent Systems Projects</h2>
+<p><strong><a href="https://www.fahadimdad.com/projects/ai-robotics/robotics-embodied-ai-systems">Robotic Arm via LLMs</a></strong>
+Speech-controlled robotic arm simulator combining speech recognition, LLM reasoning, and forward kinematics. Natural language in, joint trajectory out — real-time 3D motion. The interesting part was making the LLM output usable directly as kinematic input without hardcoding command mappings.</p>
+<p><strong><a href="https://www.fahadimdad.com/projects/ai-robotics/conversational-agents-recommender-systems">AI-Powered Conversational Shopping Platform</a></strong>
+Full-stack platform using React, FastAPI, and Azure OpenAI. Multi-agent LLM with LangChain, vector-based RAG, and context-aware product recommendations.</p>
+<p><strong><a href="https://www.fahadimdad.com/projects/ai-robotics/multimodal-generative-ai-systems">Medical Claim App</a></strong>
+Azure OCR + Azure OpenAI pipeline that extracts data from handwritten prescriptions and validates medical claims against company health policy.</p>
+<hr>
+<h2 id="leadership">Leadership</h2>
+<p><strong><a href="https://www.fahadimdad.com/leadership/roles-responsibilities">Chairperson</a></strong> — IEEE Computer Society, Salim Habib University
+July 2024 – December 2024</p>
+<p>Led the chapter, organised workshops and technical competitions, expanded membership, and built industry-academia connections.</p>
+<p><strong><a href="https://www.fahadimdad.com/leadership/roles-responsibilities">Head of Operating Committees &amp; Webmaster</a></strong> — IEEE SHU Student Branch
+December 2023 – December 2024</p>
+<p>Organised TechNexus (flagship technical event). Helped build the Women in Engineering (WIE) Society, COMSOC, and EMBS sub-societies from scratch.</p>
+<p><strong><a href="https://www.fahadimdad.com/leadership/event-organization">Organiser &amp; Logistics Team Lead</a></strong> — NASA Space App Challenge
+October 2022 &amp; October 2023</p>
+<p>Co-organised at Salim Habib University (2022) and Habib University (2023). Led logistics for 100+ participant events both years. Galactic Problem Solver recognition in 2022 and 2023.</p>
+<hr>
+<h2 id="technical-skills">Technical Skills</h2>
+<p><strong>Computer Vision</strong> — OpenCV, MediaPipe, YOLOv8, YOLOv9, YOLOv11, ResNet50, object detection, multi-object tracking, pose estimation, transfer learning, ARCore, Unity</p>
+<p><strong>Machine Learning &amp; Deep Learning</strong> — PyTorch, TensorFlow, Keras, Scikit-learn, model training &amp; evaluation, anomaly detection, transfer learning</p>
+<p><strong>LLMs &amp; Agents</strong> — LangChain, LangGraph, GPT-4o, Google Gemini, prompt engineering, multi-agent orchestration, RAG</p>
+<p><strong>Data &amp; Pipelines</strong> — FastAPI, Azure OCR, Azure OpenAI, Azure AI Services, Azure Machine Learning, vector databases, SQL, Pandas, NumPy</p>
+<p><strong>Programming</strong> — Python, C++, Java, JavaFX, Dart, C#, LaTeX</p>
+<p><strong>Tools</strong> — Git, Docker, Jupyter Notebook, Streamlit, Flutter, Firebase, Arduino IDE, Postman</p>
+<hr>
+<h2 id="awards">Awards</h2>
+<p>Gold Medal — Department of Information Technology, Salim Habib University (Highest CGPA in BS Computer Science programme)
+Galactic Problem Solver — NASA Space App Challenge, 2022 and 2023
+<a href="https://www.fahadimdad.com/achievements_2/academic-awards">Dean's Honour Award</a> — 7 consecutive semesters, Salim Habib University</p>
+<hr>
+<h2 id="certifications">Certifications</h2>
+<p>AI Agents in LangGraph — DeepLearning.AI (Coursera)
+Supervised Machine Learning: Regression and Classification — DeepLearning.AI (Coursera)
+IBM RAG and Agentic AI — IBM (Coursera) — ongoing
+IBM AI Developer — IBM (Coursera) — ongoing
+Fundamentals of Agentic AI and DACA AI-First Development — Panaversity — ongoing</p>
+<hr>
+<h2 id="languages">Languages</h2>
+<p>English — Fluent (English medium of instruction throughout undergraduate degree: <a href="https://drive.google.com/file/d/1BQx6Ij5OTMoCtucbEtX-9FcoQsl5tzdD/view?usp=sharing">certificate available</a>)</p>
+<p>Urdu — Native</p>
+<p>Sindhi — Native</p>
+
+</body>
+</html>
