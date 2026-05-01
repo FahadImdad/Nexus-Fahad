@@ -2,7 +2,11 @@
   "permissions": {
     "allow": [
       "Bash(git add:*)",
-      "Bash(python3:*)"
+      "Bash(python3:*)",
+      "WebFetch(domain:fdpzone.com)",
+      "WebFetch(domain:www.imperial.ac.uk)",
+      "WebFetch(domain:www.cam.ac.uk)",
+      "WebFetch(domain:www.findamasters.com)"
     ]
   }
 }

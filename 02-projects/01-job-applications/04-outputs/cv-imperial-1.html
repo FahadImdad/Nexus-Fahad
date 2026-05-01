@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Muhammad Fahad Imdad – CV</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    @page {
+      size: A4;
+      margin: 0.55in 0.6in;
+    }
+
+    body {
+      font-family: Calibri, 'Segoe UI', Arial, sans-serif;
+      font-size: 9.8pt;
+      color: #111;
+      background: #fff;
+      padding: 0.55in 0.6in;
+      max-width: 210mm;
+      margin: auto;
+    }
+
+    /* ── NAME ── */
+    .name {
+      text-align: center;
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    /* ── CONTACT ROW ── */
+    .contact {
+      text-align: center;
+      font-size: 9pt;
+      color: #222;
+      margin-bottom: 8px;
+    }
+    .contact a {
+      color: #1a0dab;
+      text-decoration: none;
+    }
+    .contact a:hover { text-decoration: underline; }
+    .contact span { margin: 0 5px; color: #888; }
+
+    /* ── DIVIDER ── */
+    hr {
+      border: none;
+      border-top: 1.2px solid #111;
+      margin: 5px 0;
+    }
+    hr.thin {
+      border-top: 0.6px solid #ccc;
+      margin: 4px 0;
+    }
+
+    /* ── SECTION HEADING ── */
+    .section-title {
+      font-size: 10pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin: 7px 0 3px 0;
+      border-bottom: 1px solid #333;
+      padding-bottom: 1px;
+    }
+
+    /* ── ENTRY BLOCK ── */
+    .entry {
+      margin-bottom: 5px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .entry-org {
+      font-weight: 700;
+      font-size: 9.8pt;
+    }
+
+    .entry-date {
+      font-size: 9pt;
+      color: #333;
+      white-space: nowrap;
+      margin-left: 8px;
+    }
+
+    .entry-role {
+      font-style: italic;
+      font-size: 9.2pt;
+      color: #333;
+      margin-bottom: 2px;
+    }
+
+    /* ── LINKS ── */
+    a {
+      color: #1a0dab;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    .arrow {
+      display: none;
+    }
+
+    /* ── BULLET LIST ── */
+    ul {
+      padding-left: 14px;
+      margin: 2px 0 0 0;
+    }
+    ul li {
+      margin-bottom: 1.5px;
+      line-height: 1.35;
+    }
+
+    /* ── PROJECTS ── */
+    .project-item {
+      margin-bottom: 5px;
+      line-height: 1.35;
+    }
+    .project-title {
+      font-weight: 700;
+      display: block;
+      margin-bottom: 1px;
+    }
+    .project-desc {
+      display: block;
+      padding-left: 0;
+      color: #222;
+    }
+
+    /* ── SKILLS ── */
+    .skills-row {
+      margin-bottom: 2px;
+      line-height: 1.35;
+    }
+    .skills-label {
+      font-weight: 700;
+    }
+
+    /* ── AWARDS ── */
+    .award-item {
+      margin-bottom: 2px;
+      padding-left: 12px;
+      text-indent: -12px;
+      line-height: 1.35;
+    }
+
+    /* ── PAGE BREAK ── */
+    @media print {
+      body { padding: 0; }
+      .page-break { page-break-before: always; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAME -->
+  <div class="name">Muhammad Fahad Imdad</div>
+
+  <!-- CONTACT -->
+  <div class="contact">
+    <a href="tel:+923147800991">+92 314 7800991</a>
+    <span>|</span>
+    <a href="mailto:fahadimdad966@gmail.com">fahadimdad966@gmail.com</a>
+    <span>|</span>
+    <a href="https://linkedin.com/in/muhammadfahadimdad" target="_blank">linkedin.com/in/muhammadfahadimdad ↗</a>
+    <span>|</span>
+    <a href="https://fahadimdad.com" target="_blank">fahadimdad.com ↗</a>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section-title">Education</div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-org">
+        <a href="https://shu.edu.pk" target="_blank">Salim Habib University <span class="arrow">↗</span></a>
+      </div>
+      <div class="entry-date">Karachi, Pakistan</div>
+    </div>
+    <div class="entry-header">
+      <div class="entry-role">B.S. in Computer Science – CGPA 3.68/4.0 &nbsp;|&nbsp; <strong>Gold Medalist</strong></div>
+      <div class="entry-date">March 2021 – May 2025</div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-org">Private</div>
+      <div class="entry-date">Karachi, Pakistan</div>
+    </div>
+    <div class="entry-header">
+      <div class="entry-role">GCE AS &amp; A Level</div>
+      <div class="entry-date">July 2019 – Nov 2020</div>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section-title">Projects</div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/ai-robotics/robotics-embodied-ai-systems" target="_blank">Robotic Arm via LLMs <span class="arrow">↗</span></a></span>
+    <span class="project-desc">Speech-controlled robotic arm simulator using LLMs, speech recognition, and forward kinematics for real-time 3D motion.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/ai-robotics/robotics-embodied-ai-systems" target="_blank">Robotic Arm via Computer Vision <span class="arrow">↗</span></a></span>
+    <span class="project-desc">Hand-tracking robotic arm using MediaPipe and OpenCV with gesture-based control and real-time visualization.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/immersive-tech-arvrxr" target="_blank">AR Circuit Simulator <span class="arrow">↗</span></a></span>
+    <span class="project-desc">AR-based electronic circuit simulator using Unity and ARCore; integrated AI model for hardware detection and virtual component overlay.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/ai-robotics/conversational-agents-recommender-systems" target="_blank">AI-Powered Conversational Shopping Platform <span class="arrow">↗</span></a></span>
+    <span class="project-desc">Full-stack e-commerce platform using React, FastAPI and Azure OpenAI with multi-agentic LLMs, LangChain, vector-based RAG, and context-aware recommendations.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/ai-robotics/multimodal-generative-ai-systems" target="_blank">Medical Claim App <span class="arrow">↗</span></a></span>
+    <span class="project-desc">AI-powered app using Azure OCR and Azure OpenAI to extract and validate medical prescriptions against company health policy.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/ai-robotics/computer-vision-real-time-ai" target="_blank">Visual Defect Detection <span class="arrow">↗</span></a></span>
+    <span class="project-desc">ResNet50-based classifier trained on MVTec AD dataset with a Streamlit UI for industrial defect recognition.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/ai-robotics/computer-vision-real-time-ai" target="_blank">Vehicle Counting &amp; Speed Detection (YOLOv8 &amp; YOLOv11) <span class="arrow">↗</span></a></span>
+    <span class="project-desc">Lane-wise vehicle counting (YOLOv8) and speed estimation (YOLOv11) with real-time vehicle tracking.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/ai-robotics/computer-vision-real-time-ai" target="_blank">Fire Detection (YOLOv8) <span class="arrow">↗</span></a></span>
+    <span class="project-desc">YOLOv8-based fire detection system trained on video footage for safety and incident analysis.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title"><a href="https://www.fahadimdad.com/projects/ai-robotics/multimodal-generative-ai-systems" target="_blank">AI Medical Interview Platform <span class="arrow">↗</span></a></span>
+    <span class="project-desc">Personalized interview simulator for radiology professionals using Google Gemini, voice-based Q&A with real-time transcription, rubric-based AI feedback, and computer vision proctoring for exam integrity.</span>
+  </div>
+
+  <div class="project-item">
+    <span class="project-title">Brain Tumor Classification</span>
+    <span class="project-desc">ML model to classify brain tumors from MRI scans; presented at the Sindh HEC Research Showcase 2024.</span>
+  </div>
+
+  <!-- EXPERIENCES -->
+  <div class="section-title">Experiences</div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-org"><a href="https://beam.ai" target="_blank">Beam AI <span class="arrow">↗</span></a></div>
+      <div class="entry-date">Karachi, Pakistan</div>
+    </div>
+    <div class="entry-header">
+      <div class="entry-role">AI Agent Engineer</div>
+      <div class="entry-date">Nov 2025 – Present</div>
+    </div>
+    <ul>
+      <li>Designed and deployed autonomous AI agents replacing manual business processes with intelligent, fully automated systems.</li>
+      <li>Built multi-step agent architectures using graph-based workflow systems, LLM orchestration, and external tool integration for enterprise clients including Booth &amp; Partner and UNiDAYS.</li>
+      <li>Implemented dynamic task routing, error handling, retry logic, and context management for long-running multi-step workflows.</li>
+      <li>Integrated enterprise systems (Airtable, Slack, email) and developed evaluation frameworks with feedback loops for continuous improvement.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-org"><a href="https://www.systemsltd.com" target="_blank">Systems Limited <span class="arrow">↗</span></a></div>
+      <div class="entry-date">Karachi, Pakistan</div>
+    </div>
+    <div class="entry-header">
+      <div class="entry-role">AI &amp; Data Science Intern</div>
+      <div class="entry-date">June 2025 – Oct 2025</div>
+    </div>
+    <ul>
+      <li>Built AI solutions across Computer Vision, NLP, and Generative AI for enterprise use cases.</li>
+      <li>Led development of Medical Claim App (Azure OCR + Azure OpenAI) and AI-powered chat shopping platform (React, Azure OpenAI).</li>
+      <li>Trained and evaluated models using Python, Scikit-learn, TensorFlow and Keras; hands-on experience with Azure Machine Learning and Azure Cognitive Services.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-org"><a href="https://www.fahadimdad.com/leadership/roles-responsibilities" target="_blank">IEEE Computer Society, Salim Habib University <span class="arrow">↗</span></a></div>
+      <div class="entry-date">Karachi, Pakistan</div>
+    </div>
+    <div class="entry-header">
+      <div class="entry-role">Chairperson</div>
+      <div class="entry-date">July 2024 – Dec 2024</div>
+    </div>
+    <ul>
+      <li>Led the chapter organising workshops, competitions, and networking events; expanded membership and industry-academia collaborations.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-org"><a href="https://www.fahadimdad.com/leadership/roles-responsibilities" target="_blank">IEEE SHU Student Branch, Salim Habib University <span class="arrow">↗</span></a></div>
+      <div class="entry-date">Karachi, Pakistan</div>
+    </div>
+    <div class="entry-header">
+      <div class="entry-role">Head of Operating Committees &amp; Webmaster</div>
+      <div class="entry-date">Dec 2023 – Dec 2024</div>
+    </div>
+    <ul>
+      <li>Organised TechNexus flagship event; developed Women in Engineering (WIE) Society, COMSOC, and EMBS within IEEE SHU.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-org"><a href="https://smartcitylab.neduet.edu.pk/" target="_blank">Smart City Lab, NCAI-NEDUET <span class="arrow">↗</span></a></div>
+      <div class="entry-date">Karachi, Pakistan</div>
+    </div>
+    <div class="entry-header">
+      <div class="entry-role">Research Intern</div>
+      <div class="entry-date">Mar 2023 – Aug 2023</div>
+    </div>
+    <ul>
+      <li>Developed AR application for electronic circuit simulation using Unity, ARCore and AI; integrated AI model for hardware detection and virtual overlay superimposition.</li>
+    </ul>
+  </div>
+
+  <!-- LEADERSHIP -->
+  <div class="section-title">Leadership Activities</div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-org"><a href="https://www.fahadimdad.com/leadership/event-organization" target="_blank">NASA Space App Challenge <span class="arrow">↗</span></a></div>
+      <div class="entry-date">Karachi, Pakistan</div>
+    </div>
+    <div class="entry-header">
+      <div class="entry-role">Organizer, Logistics Team Lead and Ambassador</div>
+      <div class="entry-date">Oct 2022 &amp; Oct 2023</div>
+    </div>
+    <ul>
+      <li>Organised NASA Space Apps Challenge at Salim Habib University (2022) and Habib University (2023); led logistics team ensuring smooth operations.</li>
+    </ul>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section-title">Skills &amp; Language Proficiencies</div>
+
+  <div class="skills-row">
+    <span class="skills-label">Technologies: </span>
+    OpenCV, TensorFlow, Keras, Scikit-learn, PyTorch, MediaPipe, ARCore, Unity, LangChain, Hugging Face Transformers, Docker, Azure AI Services, Jupyter Notebook, Git, Flutter, Firebase, Arduino IDE
+  </div>
+  <div class="skills-row">
+    <span class="skills-label">Technical Skills: </span>
+    AI, Machine Learning, Deep Learning, Computer Vision, NLP, Agentic AI &amp; LLM Orchestration, Robotics, AR/VR, Model Training &amp; Evaluation, Data Analysis, Feature Engineering
+  </div>
+  <div class="skills-row">
+    <span class="skills-label">Programming Languages: </span>
+    Python, C++, Java, JavaFX, Dart, C#, LaTeX
+  </div>
+  <div class="skills-row">
+    <span class="skills-label">Soft Skills: </span>
+    Communication, Leadership, Problem-Solving, Critical Thinking, Team Management, Research
+  </div>
+  <div class="skills-row">
+    <span class="skills-label">Languages: </span>
+    Sindhi (Native), Urdu (Native), English (Fluent)
+  </div>
+
+  <!-- AWARDS -->
+  <div class="section-title">Awards</div>
+
+  <div class="award-item">
+    • <strong>Gold Medal</strong> – Presented by Department of Information Technology, Salim Habib University
+  </div>
+  <div class="award-item">
+    • <strong>Galactic Problem Solver</strong> – Presented by NASA Space App Challenge (Oct 2022, Oct 2023)
+  </div>
+  <div class="award-item">
+    • <strong><a href="https://www.fahadimdad.com/achievements_2/academic-awards" target="_blank">Dean Honor Award <span class="arrow">↗</span></a></strong> – Presented by Dean, Department of Information Technology, Salim Habib University
+    (Spring 2021, Spring 2022, Fall 2022, Spring 2023, Fall 2023, Spring 2024, Fall 2024)
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <div class="section-title">Online Courses &amp; Certifications</div>
+
+  <div class="award-item">• <strong>AI Agents in LangGraph</strong> – DeepLearning.AI – Coursera</div>
+  <div class="award-item">• <strong>Supervised Machine Learning: Regression and Classification</strong> – DeepLearning.AI – Coursera</div>
+  <div class="award-item">• <strong>IBM RAG and Agentic AI</strong> – IBM – Coursera – <em>ongoing</em></div>
+  <div class="award-item">• <strong>IBM AI Developer</strong> – IBM – Coursera – <em>ongoing</em></div>
+  <div class="award-item">• <strong>Fundamentals of Agentic AI and DACA AI-First Development</strong> – Panaversity – <em>ongoing</em></div>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Personal Statement — MSc Computing (Visual Computing and Robotics)
+## Imperial College London | Muhammad Fahad Imdad
+
+I am an AI Agent Engineer at Beam AI, where I design and deploy autonomous multi-step agent architectures for enterprise clients across finance, healthcare, and operations. I graduated as Gold Medalist from Salim Habib University with the highest CGPA in my BS Computer Science programme, earning the Dean's Honour Award for seven consecutive semesters.
+
+My work sits at the convergence of language, vision, and autonomous action. At Beam AI I build graph-based workflow systems with LLM orchestration, dynamic task routing, error recovery, and context management for long-running pipelines. At Systems Limited I developed a medical claims automation tool using Azure OCR and Azure OpenAI to extract and validate handwritten prescriptions, and a conversational shopping platform using LangChain and vector-based RAG. At Smart City Lab NCAI-NEDUET I built an AR circuit simulator using Unity, ARCore, and AI-based hardware detection. That project was my first real encounter with the power of overlaying intelligent computation onto physical reality, and it stayed with me.
+
+Two robotics projects define my research direction most clearly. The first was a speech-controlled robotic arm driven by LLMs and forward kinematics, an early attempt to make language the interface for physical action. The second was a hand-tracking robotic arm using MediaPipe and OpenCV, real-time gesture-based control of a physical system. Both showed me what becomes possible when vision, language, and mechanical action are brought together. MSc Computing (Visual Computing and Robotics) at Imperial is where I want to take those ideas to the research frontier.
+
+The modules I am most eager to pursue are Robot Learning, Human-Robot Interaction, Computer Vision, and Reinforcement Learning. Together they address the core problem I care about, which is how you build a robot that learns from its environment, understands human intent, and acts reliably in unstructured physical spaces. That is the question I intend to answer through my dissertation and beyond.
+
+My longer-term goal is embodied AI, systems that combine language understanding, visual perception, and physical action to work alongside humans in real environments. My grandmother suffered a stroke in rural Sindh when the nearest neurologist was hours away. Her outcome was determined not by the severity of her condition but by where she lived. That experience has never left me. The systems I want to build are the ones that close that gap.
+
+I bring to Imperial not just technical skills but professional depth rarely found at MSc entry level, and leadership experience as IEEE Computer Society Chairperson. Imperial's research environment in visual computing and robotics is where I will build the theoretical foundations to match what I have already built in practice.
